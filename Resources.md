@@ -6,10 +6,10 @@
 
 ##Literature
 
-http://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf
+[An Industrial-Strength Audio Search Algorithm](http://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf)
 
-http://webhome.csc.uvic.ca/~gtzan/output/marsyas2000.pdf
+[MARSYAS: A framework for audio analysis](http://webhome.csc.uvic.ca/~gtzan/output/marsyas2000.pdf)
 
-http://webhome.csc.uvic.ca/~gtzan/output/taslp2010gtzan.pdf
+[Musical Instrument Classification Using Individual Partials](http://webhome.csc.uvic.ca/~gtzan/output/taslp2010gtzan.pdf)
 
-http://www.dcs.gla.ac.uk/ssms07/teaching-material/SSMS2007_StephenDownie.pdf
+[Introduction to Music Information Retrieval Research:Past, Present and Future](http://www.dcs.gla.ac.uk/ssms07/teaching-material/SSMS2007_StephenDownie.pdf)

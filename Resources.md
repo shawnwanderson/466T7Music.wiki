@@ -1,8 +1,8 @@
-Marsyas[https://github.com/marsyas/marsyas]
+[Marsyas](https://github.com/marsyas/marsyas)
 
-https://github.com/abramhindle/mostitch
+[Mostitch](https://github.com/abramhindle/mostitch)
 
-https://github.com/abramhindle/skruntskruntlive
+[Skruntskruntlive](https://github.com/abramhindle/skruntskruntlive)
 
 ##Literature
 

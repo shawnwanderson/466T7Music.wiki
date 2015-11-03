@@ -1,4 +1,4 @@
-[Marsyas]https://github.com/marsyas/marsyas
+Marsyas[https://github.com/marsyas/marsyas]
 
 https://github.com/abramhindle/mostitch
 

@@ -19,3 +19,6 @@
 
 [Machine recognition of timbre using steady-state tone of acoustic musical instruments]
 (http://www.music.mcgill.ca/~ich/research/icmc98/icmc98.timbre.pdf)
+
+[Music Information Retrieval]
+(http://www.nyu.edu/classes/bello/DCMS_files/8-MIR.pdf)

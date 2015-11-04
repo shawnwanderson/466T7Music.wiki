@@ -13,3 +13,9 @@
 [Musical Instrument Classification Using Individual Partials](http://webhome.csc.uvic.ca/~gtzan/output/taslp2010gtzan.pdf)
 
 [Introduction to Music Information Retrieval Research:Past, Present and Future](http://www.dcs.gla.ac.uk/ssms07/teaching-material/SSMS2007_StephenDownie.pdf)
+
+[Mel Frequency Cepstral Coefficient (MFCC) tutorial]
+(http://practicalcryptography.com/miscellaneous/machine-learning/guide-mel-frequency-cepstral-coefficients-mfccs/)
+
+[Machine recognition of timbre using steady-state tone of acoustic musical instruments]
+(http://www.music.mcgill.ca/~ich/research/icmc98/icmc98.timbre.pdf)

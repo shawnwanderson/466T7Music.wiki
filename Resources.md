@@ -22,3 +22,5 @@
 
 [Music Information Retrieval]
 (http://www.nyu.edu/classes/bello/DCMS_files/8-MIR.pdf)
+
+[Generic Metric Extraction Framework](https://www.crim.ca/Publications/2006/documents/plein_texte/ASD_AliE_IWSM06.pdf)
